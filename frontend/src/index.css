@@ -1,0 +1,111 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Open Sans', sans-serif;
+  color: #292D29;
+  background: #F6F3EA;
+
+  --olive: #354536;
+  --ivory: #F6F3EA;
+  --sage: #A6B39A;
+  --terracotta: #BD8068;
+  --charcoal: #292D29;
+  --sand: #E8E1D3;
+  --white: #FFFFFF;
+
+  /* Typography */
+  --font-display: 'Open Sans', sans-serif;
+  --font-subheading: 'Archivo', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  font-weight: 400;
+  background: var(--ivory);
+  color: var(--charcoal);
+}
+
+/* MAIN HEADINGS */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+/* SUBHEADINGS */
+.subheading,
+.section-subtitle,
+.card-subtitle {
+  font-family: var(--font-subheading);
+  font-weight: 600;
+}
+
+/* BODY TEXT */
+p,
+span,
+label,
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+  font-weight: 400;
+}
+
+/* BUTTONS */
+button {
+  font-family: var(--font-body);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* FORM ELEMENTS */
+button,
+input,
+textarea,
+select {
+  font-size: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--terracotta);
+  outline-offset: 3px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--sage);
+  color: var(--charcoal);
+}
